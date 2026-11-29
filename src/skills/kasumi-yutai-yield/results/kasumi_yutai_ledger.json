@@ -2273,5 +2273,18 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-11-29",
+    "code": "8818",
+    "company": "京阪神ビルディング",
+    "total_yield_pct": 9.2,
+    "source_title": "【利回り9.2％】株主優待到着",
+    "source_url": "https://kasumichan.com/2026/11/29/keihanshin-building-2/",
+    "matched_text": "【利回り9.2％】株主優待到着",
+    "benefit_content": "新着記事→ 利回り9.6％ 株主優待新設 毎年9月末時点で600株以上保有する株主が対象です。 保有株式数 優待ポイント 600株～999株 25,000ポイント 1,000株以上 50,000ポイント プレミアム優待倶楽部では、お米やブランド牛、スイーツ、家電、体験ギフトなど5",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
