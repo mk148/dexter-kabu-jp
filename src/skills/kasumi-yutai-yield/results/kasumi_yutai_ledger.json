@@ -2299,5 +2299,31 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-02",
+    "code": "3475",
+    "company": "10万円分のデジタルギフト",
+    "total_yield_pct": 13.0,
+    "source_title": "【利回り13％】10万円分のデジタルギフトがもらえる特別優待実施！",
+    "source_url": "https://kasumichan.com/2026/12/01/goodcom-asset/",
+    "matched_text": "【利回り13％】10万円分のデジタルギフトがもらえる特別優待実施！",
+    "benefit_content": "デジタルギフトがもらえる特別優待実施！ 2026.12.01 グッドコムアセット（証券コード：3475、東証プライム・福証）が2026年12月1日、上場11周年を記念した特別株主優待（記念株主優待）の実施を発表しました",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-02",
+    "code": "9213",
+    "company": "セイファート",
+    "total_yield_pct": 13.0,
+    "source_title": "【利回り13％】危険な株主優待新設？",
+    "source_url": "https://kasumichan.com/2026/12/01/seyfert/",
+    "matched_text": "【利回り13％】危険な株主優待新設？",
+    "benefit_content": "新着記事→ 【利回り7.2％株主優待】ADワークスグループ（2982） 銘柄 セイファート（9213） 優待内容 QUOカード21,000円分 必要株数 200株以上 権利確定月 12月 初回権利確定日 2026年12月31日 継続保有条件 なし 優待利回りは13.43％！ 株価",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
