@@ -3815,5 +3815,29 @@
       "roe": 8.61,
       "fcf": 1406.0
     }
+  },
+  {
+    "id": 137,
+    "date": "2026-12-03",
+    "event_date": null,
+    "signal": "D",
+    "code": "7500",
+    "company": "西川計測",
+    "price_at_signal": 10120.0,
+    "buy_thesis": "",
+    "exit_condition": "",
+    "returns": {},
+    "title": "前日比-8.2% / 株価10,120円",
+    "reason": "前日比-8.2% / 開示なし",
+    "financials": {
+      "name": "西川計測",
+      "price": 10120.0,
+      "per": 11.9,
+      "pbr": 1.43,
+      "dividend_yield_pct": 3.46,
+      "mktcap": 34700,
+      "roe": 9.7,
+      "fcf": 3465.0
+    }
   }
 ]
