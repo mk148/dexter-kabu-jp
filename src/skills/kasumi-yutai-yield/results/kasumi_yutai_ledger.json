@@ -2351,5 +2351,31 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-05",
+    "code": "7539",
+    "company": "アイナボホールディングス",
+    "total_yield_pct": 6.9,
+    "source_title": "【総合利回り6.90％】アイナボホールディングスから株主優待到着！",
+    "source_url": "https://kasumichan.com/2026/12/05/ainavo-yutai-digitalgift/",
+    "matched_text": "【総合利回り6.90％】アイナボホールディングスから株主優待到着！",
+    "benefit_content": "デジタルギフト1,000円相当（年2回） 年間優待額： 2,000円相当 2026年9月権利分から、従来のQUOカードからデジタルギフトに変更されました。AmazonギフトカードやQUOカードPay、PayPayマネーライトなどから交換先を選べます。 実際に届いたデジタルギフトが",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-05",
+    "code": "1885",
+    "company": "東亜建設工業",
+    "total_yield_pct": 5.0,
+    "source_title": "【総合利回り5％】株主優待拡充！100株で2,000円分のデジタルギフト新設",
+    "source_url": "https://kasumichan.com/2026/12/02/biken-techno/",
+    "matched_text": "【総合利回り5％】株主優待拡充！100株で2,000円分のデジタルギフト新設",
+    "benefit_content": "デジタルギフト®（Amazonギフトカード、QUOカードPay、PayPayマネーライト 他） 保有株式数 変更前 変更後（拡充） 100株以上 1,000株未満 対象外 デジタルギフト® 2,000円分（新設） 1,000株以上 デジタルギフト® 2,500円分 デジタルギフト",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
