@@ -2520,5 +2520,18 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-16",
+    "code": "4746",
+    "company": "東計電算",
+    "total_yield_pct": 7.5,
+    "source_title": "【配当利回り約7.5％】株主優待廃止も大幅増配！",
+    "source_url": "https://kasumichan.com/2026/12/15/toukeidensan/",
+    "matched_text": "【配当利回り約7.5％】株主優待廃止も大幅増配！",
+    "benefit_content": "100株以上保有の株主 廃止前の優待内容： おこめ券など（保有株数に応じて贈呈） 2025年12月末基準日の株主優待を最後に終了しており、2026年12月末以降の優待はありません",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
