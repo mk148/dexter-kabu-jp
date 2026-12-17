@@ -2546,5 +2546,31 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-17",
+    "code": "9625",
+    "company": "セレスポ",
+    "total_yield_pct": 12.0,
+    "source_title": "【利回り12％】セレスポ（9625）記念優待実施",
+    "source_url": "https://kasumichan.com/2026/12/17/cerespo/",
+    "matched_text": "【利回り12％】セレスポ（9625）記念優待実施",
+    "benefit_content": "GREEN×EXPO 2027の入場券（1枚5,500円相当） 贈呈時期： 2027年5月（予定） 【保有株数別の優待内容】 保有株数 入場券 額面相当 100株以上500株未満 1枚 5,500円 500株以上1,000株未満 2枚 11,000円 1,000株以上 4枚 22",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-17",
+    "code": "3634",
+    "company": "ソケッツ",
+    "total_yield_pct": 10.89,
+    "source_title": "【総合利回り最大10.89％】6万円で買える上場記念優待！",
+    "source_url": "https://kasumichan.com/2026/12/17/sokets/",
+    "matched_text": "【総合利回り最大10.89％】6万円で買える上場記念優待！",
+    "benefit_content": "図書カード1,000円分（今回限り） 今回の記念優待は、通常の株主優待に追加してもらえます。 【通常の株主優待】 1年未満： タワーレコードギフトカード1,500円分 1年以上3年未満： TOHOシネマズ ギフトカード3,000円分 3年以上： タワーレコードギフトカード1,50",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
