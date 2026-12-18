@@ -2572,5 +2572,18 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-18",
+    "code": "3231",
+    "company": "野村不動産ホールディングス",
+    "total_yield_pct": 7.3,
+    "source_title": "【利回り7.3％】株主優待新設【12月18日】",
+    "source_url": "https://kasumichan.com/2026/12/18/nomura-fudosan/",
+    "matched_text": "【利回り7.3％】株主優待新設【12月18日】",
+    "benefit_content": "ホテル・飲食店・スポーツクラブの優待券 初回基準日： 2027年3月31日 優待発送時期： 2027年6月予定 【優待が使える施設】 ・ホテル：野村不動産ホテルズおよびUDSが運営するホテル ・飲食店：「新宿野村ビル」「日本橋室町野村ビル（YUITO）」内の一部飲食店 ・スポーツ",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
