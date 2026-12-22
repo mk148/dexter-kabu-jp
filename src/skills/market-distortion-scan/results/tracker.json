@@ -3912,5 +3912,53 @@
       "roe": 3.49,
       "fcf": 152.0
     }
+  },
+  {
+    "id": 141,
+    "date": "2026-12-22",
+    "event_date": null,
+    "signal": "C",
+    "code": "5945",
+    "company": "天龍製鋸",
+    "price_at_signal": 2209.0,
+    "buy_thesis": "",
+    "exit_condition": "",
+    "returns": {},
+    "title": "自己株式の取得及び自己株式立会外買付取引（ＴｏＳＴＮｅＴ－３）による自己株式の買付けに関するお知らせ",
+    "reason": "自社株買い取得決議",
+    "financials": {
+      "name": "天龍製鋸",
+      "price": 2209.0,
+      "per": 19.0,
+      "pbr": 0.5,
+      "dividend_yield_pct": 5.56,
+      "mktcap": 24700,
+      "roe": 13.91,
+      "fcf": 1242.0
+    }
+  },
+  {
+    "id": 142,
+    "date": "2026-12-22",
+    "event_date": null,
+    "signal": "D",
+    "code": "3299",
+    "company": "ムゲンＥ",
+    "price_at_signal": 1195.0,
+    "buy_thesis": "",
+    "exit_condition": "",
+    "returns": {},
+    "title": "前日比-14.9% / 株価1,215円",
+    "reason": "前日比-14.9% / 悪材料なし",
+    "financials": {
+      "name": "ムゲンエステート",
+      "price": 1195.0,
+      "per": 8.2,
+      "pbr": 0.81,
+      "dividend_yield_pct": 6.42,
+      "mktcap": 29600,
+      "roe": 15.47,
+      "fcf": 5936.0
+    }
   }
 ]
