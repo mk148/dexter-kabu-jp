@@ -2611,5 +2611,31 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-25",
+    "code": "4060",
+    "company": "rakumo",
+    "total_yield_pct": 6.0,
+    "source_title": "【利回り6％】rakumo、株主優待を年間2万円に拡充！配当も2倍へ",
+    "source_url": "https://kasumichan.com/2026/12/25/rakumo-yutai-haikou-2027/",
+    "matched_text": "【利回り6％】rakumo、株主優待を年間2万円に拡充！配当も2倍へ",
+    "benefit_content": "（現行・2027年6月末まで）： デジタルギフト 7,500円分（年2回・年間15,000円分） 優待内容（新制度・2027年12月末以降予定）： デジタルギフト 10,000円分（年2回・年間20,000円分）※6ヶ月以上の継続保有条件あり デジタルギフトはPayPayマネーラ",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-25",
+    "code": "8207",
+    "company": "テンアライド",
+    "total_yield_pct": 6.8,
+    "source_title": "3万円で買える利回り6.8％株主優待銘柄",
+    "source_url": "https://kasumichan.com/2026/12/25/ten-allied-yutai/",
+    "matched_text": "3万円で買える利回り6.8％株主優待銘柄",
+    "benefit_content": "電子株主優待券（年2回） 【保有株数ごとの優待内容（1回あたり）】 保有株数 優待金額 100株以上 1,000円相当 500株以上 5,000円相当 1,000株以上 10,000円相当 1,500株以上 15,000円相当 ※1,500株以上を1年以上継続保有すると、さらに3",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
