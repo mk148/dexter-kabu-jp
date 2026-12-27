@@ -3960,5 +3960,53 @@
       "roe": 15.47,
       "fcf": 5936.0
     }
+  },
+  {
+    "id": 143,
+    "date": "2026-12-25",
+    "event_date": null,
+    "signal": "C",
+    "code": "7870",
+    "company": "福島印",
+    "price_at_signal": 370.0,
+    "buy_thesis": "",
+    "exit_condition": "",
+    "returns": {},
+    "title": "自己株式取得及び自己株式立会外買付取引（N-NET３）による自己株式の買付けに関するお知らせ",
+    "reason": "自社株買い取得決議",
+    "financials": {
+      "name": "福島印刷",
+      "price": 370.0,
+      "per": 12.5,
+      "pbr": 0.37,
+      "dividend_yield_pct": 2.97,
+      "mktcap": 2220,
+      "roe": 3.37,
+      "fcf": 17.0
+    }
+  },
+  {
+    "id": 144,
+    "date": "2026-12-25",
+    "event_date": null,
+    "signal": "C",
+    "code": "8361",
+    "company": "大垣銀",
+    "price_at_signal": 1256.0,
+    "buy_thesis": "",
+    "exit_condition": "",
+    "returns": {},
+    "title": "自己株式取得に係る事項の決定に関するお知らせ",
+    "reason": "自社株買い取得決議",
+    "financials": {
+      "name": "大垣共立銀行",
+      "price": 1256.3,
+      "per": 10.5,
+      "pbr": 0.62,
+      "dividend_yield_pct": 2.96,
+      "mktcap": 257600,
+      "roe": 15.83,
+      "fcf": 170681.0
+    }
   }
 ]
