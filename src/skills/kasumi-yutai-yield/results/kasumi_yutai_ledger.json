@@ -2650,5 +2650,44 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-28",
+    "code": "3657",
+    "company": "ポールトゥウィンホールディングス",
+    "total_yield_pct": 8.2,
+    "source_title": "【利回り8.2％】株主優待拡充【12月28日】",
+    "source_url": "https://kasumichan.com/2026/12/28/ptw-yutai-kakudai-2027/",
+    "matched_text": "【利回り8.2％】株主優待拡充【12月28日】",
+    "benefit_content": "株主優待ポイント（1ポイント＝1円相当） 【2027年1月末の株主優待ポイント】 保有株数 1年未満 1年以上 1,000～1,499株 12,000pt 14,000pt 1,500～1,999株 20,000pt 23,000pt 2,000～2,499株 30,000pt ",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-28",
+    "code": "7689",
+    "company": "コパ・コーポレーション",
+    "total_yield_pct": 7.33,
+    "source_title": "ザイ・オンライン 株主優待おすすめ情報[2026年]",
+    "source_url": "https://diamond.jp/zai/category/kabunushiyutai",
+    "matched_text": "コパ・コーポレーション（7689） 配当＋優待利回り 7.33% / 配当利回り ― / 確定月 2月末",
+    "benefit_content": "300株以上で9000円分のQUOカードPay。今回から株主優待を新設。2028年以降は1年以上の継続保有が条件",
+    "status": "watch",
+    "source": "diamond.jp/zai",
+    "holding_status": ""
+  },
+  {
+    "date": "2026-12-28",
+    "code": "7513",
+    "company": "コジマ",
+    "total_yield_pct": 5.07,
+    "source_title": "ザイ・オンライン 株主優待おすすめ情報[2026年]",
+    "source_url": "https://diamond.jp/zai/category/kabunushiyutai",
+    "matched_text": "コジマ（7513） 配当＋優待利回り 5.07% / 配当利回り 2.17% / 確定月 2月末、8月末",
+    "benefit_content": "「コジマ」や「ビックカメラ」などの実店舗及び自社通販サイトで使える株主買物優待券を、2月は100株で2000円分、500株で4000円分、1000株以上で6000円分。8月は100株で2000円分、500株で4000円分、1000株で6000円分、3000株で1万6000円分、5",
+    "status": "watch",
+    "source": "diamond.jp/zai",
+    "holding_status": ""
   }
 ]
