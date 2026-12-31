@@ -2702,5 +2702,18 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2026-12-31",
+    "code": "3987",
+    "company": "となるエコモット",
+    "total_yield_pct": 8.3,
+    "source_title": "【最大利回り8.3％】株主優待到着",
+    "source_url": "https://kasumichan.com/2026/12/31/ecomotto-shareholder-benefits-2027/",
+    "matched_text": "【最大利回り8.3％】株主優待到着",
+    "benefit_content": "4,000円相当の「石屋製菓」クーポン、または5,000円相当の「藤山水産加工」クーポン 継続保有条件： 2027年8月末基準日から1年以上 ※いずれも送料込みです。2026年8月末基準日の優待には継続保有条件はありませんでしたが、2027年8月末からは1年以上の継続保有が必要に",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
