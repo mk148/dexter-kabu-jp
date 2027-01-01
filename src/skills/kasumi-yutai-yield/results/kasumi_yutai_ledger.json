@@ -2715,5 +2715,18 @@
     "status": "watch",
     "source": "kasumichan.com",
     "holding_status": ""
+  },
+  {
+    "date": "2027-01-01",
+    "code": "3048",
+    "company": "ビックカメラ",
+    "total_yield_pct": 5.8,
+    "source_title": "【利回り4.7％（長期5.8％）】おすすめ株主優待銘柄",
+    "source_url": "https://kasumichan.com/2027/01/01/biccamera-shareholder-benefits/",
+    "matched_text": "【利回り4.7％（長期5.8％）】おすすめ株主優待銘柄",
+    "benefit_content": "（100株） 2月末 2,000円分 8月末 1,000円分 年間合計 3,000円分 さらに、長期保有特典もあります。 1年以上2年未満の継続保有：1,000円分追加 2年以上の継続保有：2,000円分追加 長期保有することで、優待額がアップするのは嬉しいですね！ ※長期保有特",
+    "status": "watch",
+    "source": "kasumichan.com",
+    "holding_status": ""
   }
 ]
